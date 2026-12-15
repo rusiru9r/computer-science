@@ -125,7 +125,7 @@ def sell_item():
                 "total": total
             }
 
-            print("\n--- Customer Receipt ---")
+            print("- Customer Receipt ---")
             print("Item:", item["name"])
             print("Quantity:", quantity)
             print("Unit Price: Rs.", item["price"])
