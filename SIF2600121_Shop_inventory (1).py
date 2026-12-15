@@ -10,7 +10,7 @@ def get_integer(message):
         if value >= 0:
             return value
         else:
-            print("Invalid number. Please try again.")
+            print("Invalid . Please try again.")
 
 
 def get_price(message):
